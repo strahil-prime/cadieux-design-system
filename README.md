@@ -8,7 +8,7 @@ components, with toolbar switches for theme and brand (CADIEUX, Generali).
 [wanio/halo-health](https://github.com/wanio/halo-health) (`apps/product/.storybook`
 and `*.stories.tsx`, tokens in `packages/tokens`).
 
-Built from wanio/halo-health `adb992f` (pull request #2).
+Built from wanio/halo-health `cf85b22` (pull request #2).
 
 ## Updating
 
